@@ -1,0 +1,17 @@
+{
+  "name": "proyecto-modelado-typescript",
+  "version": "1.0.0",
+  "description": "Modelado de un centro cultural y estudio de arte",
+  "main": "starter/index.ts",
+  "scripts": {
+    "start": "ts-node starter/index.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
